@@ -1,0 +1,1 @@
+export CARGO_HOME="$(pwd -W)/.tools/cargo" RUSTUP_HOME="$(pwd -W)/.tools/rust" PATH="$PWD/.tools/cargo/bin:$PWD/.tools/binutils/mingw64/bin:$PWD/.tools/rust/toolchains/stable-x86_64-pc-windows-gnu/lib/rustlib/x86_64-pc-windows-gnu/bin/self-contained:$PATH" CARGO_HTTP_MULTIPLEXING=false

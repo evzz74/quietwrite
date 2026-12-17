@@ -1,0 +1,49 @@
+# Craft Anything / T3 local runtime data
+# These may contain private conversations, local paths, or credentials.
+/agent-session.jsonl
+/feed.json
+/craft.json
+/usage.json
+/inbox/
+/capture/
+/investigation.cany/
+/pinned/
+/checks/
+
+# Logs and local tool records
+*.log
+*.lock
+*.tmp
+!Cargo.lock
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.kdbx
+**/credentials.json
+
+# Rust / local build tools
+**/.tools/
+**/target/
+**/.cargo/config.toml
+
+# Compiled binaries
+*.exe
+*.dll
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store

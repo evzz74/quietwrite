@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "name": "Minimum alternative index",
+      "group": "Suggestions",
+      "value": 0,
+      "source": "TextChecking RVA 50182 IL_000d"
+    },
+    {
+      "name": "Promotions enabled",
+      "group": "Messages",
+      "value": false,
+      "source": "User request, PushedContent RVA 8805"
+    },
+    {
+      "name": "English checker",
+      "group": "Suggestions",
+      "value": "Harper American English",
+      "estimated": true
+    },
+    {
+      "name": "Local model URL",
+      "group": "Settings",
+      "value": "http://127.0.0.1:3425/v1",
+      "source": "User request"
+    }
+  ]
+}
